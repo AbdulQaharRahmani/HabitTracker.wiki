@@ -1,6 +1,9 @@
 # HabitTracker Wiki
 
-## 🔧 Backend
-- [Backend Deployment](Backend-Deployment)
-- [API Endpoints](Endpoints)
-- [Health Check](Health-Check)
+## Home
+- [Home](Home)
+
+## Backend
+- [ERD](Habit Tracker ERD)
+- [Online Server](Connect to Online Server)
+
