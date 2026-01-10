@@ -1,7 +1,6 @@
-# Sidebar
+# HabitTracker Wiki
 
-- [Home](Home)
-- [Setup](Setup)
-- [Endpoints](Endpoints)
-- [Test Accounts](Test-Accounts)
-- [FAQ](FAQ)
+## 🔧 Backend
+- [Backend Deployment](Backend-Deployment)
+- [API Endpoints](Endpoints)
+- [Health Check](Health-Check)
