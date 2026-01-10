@@ -4,6 +4,5 @@
 - [Home](Home)
 
 ## Backend
-- [ERD](Habit Tracker ERD)
-- [Online Server](Connect to Online Server)
-
+- [ERD](Habit-Tracker-ERD)
+- [Online Server](Connect-to-Online-Server)
