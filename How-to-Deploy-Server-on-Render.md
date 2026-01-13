@@ -1,8 +1,8 @@
-To deploy server on **Render**, We need to follow these steps:
+To deploy server on **Render**, you need to follow these steps:
 
-1. Create an account on **Render**.
+1. Create an account on **Render** (https://render.com).
 
-2. On **Render**, create a new project (https://render.com).
+2. On **Render**, create a new project.
 
 3. In this new Project, create a new **Web Service**.
 
@@ -10,12 +10,12 @@ To deploy server on **Render**, We need to follow these steps:
 
 5. You should provide info about your project:
    - Name
-   - Language (Choose Node)
-   - Branch (main)
-   - Region (example: Frankfurt)
-   - Root Directory (Write the root folder of project: example: backend)
-   - Build Command (npm install)
-   - Start Command :Write start command of your project based on `package.json`.Example (**npm start / npm run dev**)
+   - Language: (Choose Node)
+   - Branch: (main)
+   - Region: Example (Frankfurt)
+   - Root Directory: Write the root folder of project. Example (backend)
+   - Build Command: (npm install)
+   - Start Command: Write start command of your project based on `package.json`.Example (**npm start / npm run dev**)
 
 
 6. In **Instance Type** section, choose an option based on requirement. Example (**Free instance**).
