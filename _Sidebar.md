@@ -6,4 +6,7 @@
 ## Backend
 - [ERD](Habit-Tracker-ERD)  
 
-- [Online Server](Connect-to-Online-Server)
+- [Online Server](Connect-to-Online-Server)  
+
+- [How to Deploy](How-to-Deploy-Server-on-Render)  
+
