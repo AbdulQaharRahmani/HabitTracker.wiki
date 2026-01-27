@@ -31,7 +31,7 @@ net:
   port: 27017
 
 replication:
-  replSetName: "rs0"      # Enable replica set
+  replSetName: "rs0"      # Enable replica set by adding this line
 ```
 
 
